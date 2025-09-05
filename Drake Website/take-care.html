@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Behind the Scenes of Take Care</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* Color Palette from the image */
+    :root {
+      --dark-brown: #603a2e;
+      --olive: #8a8266;
+      --beige: #BF8756;
+      --light-beige: #f5f2ed;
+      --text-color: #3a2e28;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      background: url("images/Drake\ Take\ Care.jpg") no-repeat center center fixed;
+      background-size: cover;
+      color: var(--text-color);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--dark-brown);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Home Button */
+    .home-button {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: var(--beige);
+      color: var(--dark-brown);
+      padding: 10px 15px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      z-index: 1000;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .home-button:hover {
+      background-color: var(--dark-brown);
+      color: var(--light-beige);
+    }
+
+    /* Header with background album cover */
+    header {
+      text-align: center;
+      padding: 80px 20px 40px;
+      background: url("images/.jpg") no-repeat center center;
+      background-size: cover;
+      color: var(--light-beige);
+      position: relative;
+    }
+
+    header::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5); /* dark overlay for readability */
+    }
+
+    header h1, header p {
+      position: relative; /* keeps text above overlay */
+    }
+
+    header h1 {
+      font-size: 3.5rem;   /* bigger */
+      margin-bottom: 20px;
+      font-weight: 700;    /* bold */
+    }
+
+    header p {
+      font-size: 1.3rem;   /* slightly bigger */
+      font-weight: 400;
+    }
+
+    /* Sections */
+    section {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 20px;
+      background: var(--olive);
+      border-radius: 12px;
+      color: var(--light-beige);
+    }
+
+    section h2 {
+      color: black;        /* black headings */
+      margin-bottom: 15px;
+      font-size: 2.4rem;   /* bigger */
+      border-bottom: 2px solid var(--beige);
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    section p, section ul {
+      margin-bottom: 20px;
+      font-size: 1.15rem;  /* slightly bigger */
+      line-height: 1.8;    /* more spacing */
+    }
+
+    section ul {
+      list-style-type: disc;
+      margin-left: 20px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: var(--beige);
+      color: var(--dark-brown);
+    }
+
+    /* Images */
+    .media img {
+      width: 100%;
+      border-radius: 12px;
+      margin: 15px 0;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Home Button -->
+  <a href="index.html" class="home-button">Home</a>
+
+  <header>
+    <h1>Behind the Scenes of <em>Take Care</em></h1>
+    <p>The making of one of Drake's most iconic albums</p>
+  </header>
+
+  <section id="intro">
+    <h2>Introduction</h2>
+    <p><em>Take Care</em>, released in 2011, became a landmark album in Drake's career. It showcased his unique emotional vulnerability combined with innovative production techniques that would influence modern hip-hop and R&B.</p>
+  </section>
+
+  <section id="recording">
+    <h2>Recording Process</h2>
+    <p>Drake collaborated closely with producer Noah "40" Shebib, recording in multiple studios across Toronto and Los Angeles. The sessions often involved late-night experimentation with sounds and layering emotional vocals over ambient beats.</p>
+  </section>
+
+  <section id="songwriting">
+    <h2>Songwriting & Inspiration</h2>
+    <p>The lyrics reflect Drake's personal experiences, relationships, and emotions. Tracks like "Marvins Room" and "Take Care" explore heartbreak, fame, and vulnerability, capturing the rawness that fans resonated with.</p>
+  </section>
+
+  <section id="production">
+    <h2>Production & Sound</h2>
+    <p>40's signature ambient production style, including sparse beats, atmospheric synths, and filtered vocals, gave the album its moody and introspective vibe. This sound became a hallmark of Drake's music.</p>
+  </section>
+
+  <section id="funfacts">
+    <h2>Facts</h2>
+    <ul>
+      <li>Some songs were initially intended for other artists before Drake recorded them.</li>
+      <li>Drake and 40 experimented with vocal effects to achieve the album's intimate feel.</li>
+      <li>The album blends hip-hop, R&B, and electronic elements seamlessly.</li>
+    </ul>
+  </section>
+
+<section id="media" class="media">
+  <h2>Media</h2>
+  <a href="https://youtu.be/BFhomayWzSw" target="_blank">
+    <img src="images/chantal.png" alt="Drake recording in studio">
+  </a>
+  <p>Studio sessions with Drake and Chantal Kreviazuk capturing the creative process behind <em>Over My Dead Body </em>.</p>
+</section>
+
+
+  <footer>
+    <p>Sources: Interviews, documentaries, and music articles</p>
+  </footer>
+
+</body>
+</html>

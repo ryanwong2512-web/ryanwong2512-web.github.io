@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drake Discography</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Bebas Neue', sans-serif;
+      background: linear-gradient(to bottom, #8D5B4C, #3F220F);
+      color: #fff;
+      margin: 0;
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      position: relative;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 3.2em;
+      margin-bottom: 50px;
+      letter-spacing: 3px;
+      font-weight: 600;
+    }
+
+    .home-button {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-family: 'Bebas Neue', sans-serif;
+      transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+    }
+
+    .home-button:hover {
+      background: rgba(255, 255, 255, 0.15);
+      transform: scale(1.05);
+    }
+
+    .album-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      justify-content: center;
+      align-items: flex-start;
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .album {
+      flex: 1 1 250px;
+      max-width: 320px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 30px 25px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+      cursor: pointer;
+      position: relative;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .album:hover {
+      background: rgba(255, 255, 255, 0.15);
+      transform: scale(1.03);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+
+    .album h2,
+    .album p {
+      margin: 0;
+    }
+
+    .album img {
+      width: 100%;
+      margin-top: 15px;
+      border-radius: 12px;
+      max-height: 500px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .album-desc {
+      font-family: 'Roboto', sans-serif;
+      font-size: 1.2em;
+      line-height: 1.4;
+      background: rgba(0, 0, 0, 0.85);
+      padding: 10px 15px;
+      border-radius: 8px;
+      opacity: 0;
+      max-height: 0;
+      overflow: hidden;
+      transition: opacity 0.3s ease, max-height 0.3s ease;
+      margin: 15px auto 0;
+      display: inline-block;
+    }
+
+    .album:hover .album-desc {
+      opacity: 1;
+      max-height: 150px;
+    }
+  </style>
+</head>
+<body>
+
+  <a href="index.html" class="home-button">Home</a>
+  <h1>Drake Discography</h1>
+
+  <div class="album-list">
+    <a href="https://open.spotify.com/album/1LShhEEKRT5MNPcO7jtYHh?si=5BiBl9inTQGX9DAmXD6tQg" target="_blank" class="album">
+      <h2>So Far Gone</h2>
+      <p>2009</p>
+      <img src="images/So far gone.png" alt="So Far Gone">
+      <div class="album-desc">Drake’s breakthrough mixtape with hits like "Best I Ever Had" and "Successful".</div>
+    </a>
+
+    <a href="https://open.spotify.com/album/5EReyE1t1d2tzKwwATAqTo" target="_blank" class="album">
+      <h2>Thank Me Later</h2>
+      <p>2010</p>
+      <img src="images/Thank me later.jpg" alt="Thank Me Later">
+      <div class="album-desc">Drake’s debut studio album exploring fame, love, and ambition.</div>
+    </a>
+
+    <a href="https://open.spotify.com/album/0NGwRz0semIXUCSxR0uffa" target="_blank" class="album">
+      <h2>Take Care</h2>
+      <p>2011</p>
+      <img src="images/take care.jpg" alt="Take Care">
+      <div class="album-desc">Critically acclaimed album blending hip-hop and R&B, featuring Rihanna and The Weeknd.</div>
+    </a>
+
+    <a href="https://open.spotify.com/album/5HCJzEGFCedz0DxsXhk1qG" target="_blank" class="album">
+      <h2>Nothing Was the Same</h2>
+      <p>2013</p>
+      <img src="images/nothing was the same.png" alt="Nothing Was the Same">
+      <div class="album-desc">An introspective album with hits like "Started From the Bottom" and "Hold On, We’re Going Home".</div>
+    </a>
+
+    <a href="https://open.spotify.com/album/2bfWH730j0HtAJrNcg1LuP" target="_blank" class="album">
+      <h2>If You're Reading This It's Too Late</h2>
+      <p>2015</p>
+      <img src="images/iyrtitl.jpg" alt="If You're Reading This It's Too Late">
+      <div class="album-desc">A surprise mixtape showcasing Drake’s raw and darker side of hip-hop.</div>
+    </a>
+
+    <a href="https://open.spotify.com/album/5Eh3UJQnR3SRcYAuNTlj2s" target="_blank" class="album">
+      <h2>Views</h2>
+      <p>2016</p>
+      <img src="images/views.jpg" alt="Views">
+      <div class="album-desc">Includes the massive hit "One Dance", celebrating Toronto and Drake’s rise to global fame.</div>
+    </a>
+
+    <a href="https://open.spotify.com/album/02IDrT6Wq7cuiJGeYqtmnE" target="_blank" class="album">
+      <h2>More Life</h2>
+      <p>2017</p>
+      <img src="images/more life.jpg" alt="More Life">
+      <div class="album-desc">A “playlist” album featuring diverse sounds and collaborations from around the world.</div>
+    </a>
+
+    <a href="https://open.spotify.com/album/0ahdiLN9Jsk4OgGSmfClGq" target="_blank" class="album">
+      <h2>Scorpion</h2>
+      <p>2018</p>
+      <img src="images/scorpion.jpg" alt="Scorpion">
+      <div class="album-desc">Double album with hits like "In My Feelings" and "Nonstop".</div>
+    </a>
+
+    <a href="https://open.spotify.com/album/3SpBlxme9WbeQdI9kx7KAV?si=5cZNe6cNRgmGR6VTuaIp4Q" target="_blank" class="album">
+      <h2>Certified Lover Boy</h2>
+      <p>2021</p>
+      <img src="images/clb.png" alt="Certified Lover Boy">
+      <div class="album-desc">Playful, love-themed album with collaborations and hits like “Girls Want Girls” and “Way 2 Sexy”.</div>
+    </a>
+
+    <a href="https://open.spotify.com/album/5MS3MvWHJ3lOZPLiMxzOU6?si=Np1WP7a6QmymVdE0O23bLA" target="_blank" class="album">
+      <h2>Her Loss</h2>
+      <p>2022</p>
+      <img src="images/her loss.png" alt="Her Loss">
+      <div class="album-desc">Collaborative album with 21 Savage, featuring hits like “Rich Flex” and “Spin Bout U”.</div>
+    </a>
+
+    <a href="https://open.spotify.com/album/4czdORdCWP9umpbhFXK2fW?si=95fJcad0Qbmp6E7ootDKMQ" target="_blank" class="album">
+      <h2>For All the Dogs</h2>
+      <p>2023</p>
+      <img src="images/FATD.webp" alt="For All the Dogs">
+      <div class="album-desc">A versatile album featuring hits like “Slime You Out” and “First Person Shooter”, blending rap, R&B, and introspection.</div>
+    </a>
+
+    <a href="https://open.spotify.com/album/2v6x8JNW3DdI0IBkKdrBvt?si=W9T0icuURUey6AIBguFe7Q" target="_blank" class="album">
+      <h2>SSS 4 U</h2>
+      <p>2025</p>
+      <img src="images/SSS.png" alt="SSS 4 U">
+      <div class="album-desc">Collaborative album with PARTYNEXTDOOR, blending smooth R&B vibes and standout tracks like “CN Tower” and “Nokia”.</div>
+    </a>
+  </div>
+
+</body>
+</html>
